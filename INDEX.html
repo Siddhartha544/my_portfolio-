@@ -1,0 +1,1189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Siddhartha Ghosh | AI/ML Developer</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css"/>
+</head>
+<body>
+
+<!-- WELCOME SCREEN -->
+<div id="welcomeScreen">
+  <div class="welcome-content">
+    <div class="welcome-logo">
+      <span class="welcome-sg">SG</span>
+      <div class="welcome-ring"></div>
+    </div>
+    <h1 class="welcome-title">Welcome to My World</h1>
+    <p class="welcome-subtitle">Explore AI-Powered Innovation</p>
+    
+    <!-- Swipe to Continue -->
+    <div class="swipe-container">
+      <div class="swipe-track">
+        <div class="swipe-thumb" id="swipeThumb">
+          <i class="fas fa-chevron-right"></i>
+          <i class="fas fa-chevron-right"></i>
+          <i class="fas fa-chevron-right"></i>
+        </div>
+        <span class="swipe-text">Swipe to Continue</span>
+      </div>
+    </div>
+  </div>
+  <div class="welcome-particles"></div>
+</div>
+
+<!-- PAGE LOADER -->
+<div id="loader" style="display: none;">
+  <div class="loader-ring"></div>
+  <span class="loader-text">SG</span>
+</div>
+
+<!-- CUSTOM CURSOR -->
+<div id="cursor"></div>
+<div id="cursorDot"></div>
+
+<!-- NAVBAR -->
+<nav id="navbar">
+  <a href="#hero" class="logo">SG<span>.</span></a>
+  <ul id="navMenu">
+    <li><a href="#hero"         class="nl">Home</a></li>
+    <li><a href="#about"        class="nl">About</a></li>
+    <li><a href="#hobbies"      class="nl">Hobbies</a></li>
+    <li><a href="#skills"       class="nl">Skills</a></li>
+    <li><a href="#projects"     class="nl">Projects</a></li>
+    <li><a href="#resume"       class="nl">Resume</a></li>
+    <li><a href="#certs"        class="nl">Certificates</a></li>
+    <li><a href="#achievements" class="nl">Achievements</a></li>
+    <li><a href="#companions"   class="nl">Team</a></li>
+    <li><a href="#contact"      class="nl">Contact</a></li>
+  </ul>
+  <div class="nav-actions">
+    <button id="themeBtn" title="Toggle theme" aria-label="Toggle theme">
+      <i class="fas fa-sun" id="themeIco"></i>
+    </button>
+    <button id="menuBtn" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- ═══════════════════════════════════════════════════════════
+     HERO — True split-screen: photo left, glass card right
+═══════════════════════════════════════════════════════════ -->
+<section id="hero">
+  <canvas id="particles"></canvas>
+  <div class="blob blob1"></div>
+  <div class="blob blob2"></div>
+  <div class="blob blob3"></div>
+
+  <!-- Full-screen wallpaper -->
+  <div class="hero-wallpaper">
+    <img src="https://drive.google.com/thumbnail?id=1z70O-4Mcd9I9fi-3QsubV-NSz97N9ANB&sz=w800" alt="Siddhartha Ghosh" loading="eager"/>
+    <div class="hero-wallpaper-fade"></div>
+  </div>
+
+  <!-- Left content -->
+  <div class="hero-content">
+    <p class="hero-hi" data-aos="fade-down" data-aos-delay="100">Hi! I'm</p>
+    <h1 class="hero-name" data-aos="fade-up" data-aos-delay="200">SIDDHARTHA<br>GHOSH</h1>
+    <div class="hero-divider" data-aos="fade-up" data-aos-delay="280"></div>
+    <p class="hero-roles" data-aos="fade-up" data-aos-delay="320">AI/ML Developer &nbsp;|&nbsp; Deep Learning Engineer &nbsp;|&nbsp; Tech Explorer</p>
+    <p class="hero-typed-line" data-aos="fade-up" data-aos-delay="360">
+      I build <span id="typed"></span><span class="tcursor">|</span>
+    </p>
+    <p class="hero-desc" data-aos="fade-up" data-aos-delay="400">
+      Building AI-powered solutions. Creating intelligent systems.<br>
+      Solving real-world problems with technology.
+    </p>
+    <div class="hero-badges" data-aos="fade-up" data-aos-delay="440">
+      <span>AI Enthusiast</span><span>Machine Learning Engineer</span>
+      <span>Deep Learning Expert</span><span>Computer Vision Researcher</span><span>Developer</span>
+    </div>
+    <div class="hero-info-cards" data-aos="fade-up" data-aos-delay="480">
+      <div class="hic">
+        <span class="hic-l">📍 Location</span>
+        <a href="https://www.google.com/maps/search/Bankura,+West+Bengal,+India" target="_blank" rel="noopener" class="hic-v">Bankura, WB, India</a>
+      </div>
+      <div class="hic">
+        <span class="hic-l">💼 Expertise</span>
+        <span class="hic-v">AI/ML, Problem Solving</span>
+      </div>
+      <div class="hic">
+        <span class="hic-l">📞 Contact</span>
+        <a href="mailto:gsiddhartha377@gmail.com" class="hic-v">gsiddhartha377@gmail.com</a>
+      </div>
+    </div>
+    <div class="hero-connect" data-aos="fade-up" data-aos-delay="520">
+      <div>
+        <p class="cl">Connect with me</p>
+        <div class="cicons">
+          <a href="https://linkedin.com/"   target="_blank" rel="noopener" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+          <a href="mailto:gsiddhartha377@gmail.com" title="Email"><i class="fas fa-envelope"></i></a>
+          <a href="https://wa.me/916296354575?text=Hi" target="_blank" rel="noopener" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+          <a href="https://github.com/Siddhartha544"     target="_blank" rel="noopener" title="GitHub"><i class="fab fa-github"></i></a>
+        </div>
+      </div>
+      <div>
+        <p class="cl">See what I'm doing</p>
+        <div class="cicons">
+          <a href="https://github.com/Siddhartha544"   target="_blank" rel="noopener" title="GitHub"><i class="fab fa-github"></i></a>
+          <a href="https://leetcode.com/u/siddhartha_2005/" target="_blank" rel="noopener" title="LeetCode"><i class="fas fa-code"></i></a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Vertical social sidebar -->
+  <div class="v-social">
+    <a href="https://github.com/Siddhartha544"   target="_blank" rel="noopener" title="GitHub"><i class="fab fa-github"></i></a>
+    <a href="https://linkedin.com/" target="_blank" rel="noopener" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+    <a href="https://wa.me/916296354575?text=Hi" target="_blank" rel="noopener" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+    <a href="mailto:gsiddhartha377@gmail.com" title="Email"><i class="fas fa-envelope"></i></a>
+    <a href="https://leetcode.com/u/siddhartha_2005/" target="_blank" rel="noopener" title="LeetCode"><i class="fas fa-code"></i></a>
+  </div>
+
+  <a href="#about" class="scroll-cue" aria-label="Scroll down"><i class="fas fa-chevron-down"></i></a>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════════
+     ABOUT — Split: photo left wallpaper, glass card right
+═══════════════════════════════════════════════════════════ -->
+<section id="about" class="sec">
+  <!-- Background photo fills left half -->
+  <div class="about-bg">
+    <img
+      src="https://drive.google.com/thumbnail?id=1hNczAIwugrCnZxMyl0H8qDVtn44OnPNQ&sz=w800"
+      alt=""
+      class="about-bg-img"
+      aria-hidden="true"
+    />
+    <div class="about-bg-fade"></div>
+  </div>
+
+  <div class="wrap about-wrap">
+    <div class="about-card" data-aos="fade-left" data-aos-delay="100">
+      <h2 class="about-title">Who am I?</h2>
+
+      <p>I'm <strong>Siddhartha Ghosh</strong>, a passionate AI/ML developer and BCA student at the
+      Institute of Engineering and Management, Kolkata. I specialize in deep learning, computer vision,
+      and NLP — building systems that don't just work, but inspire.</p>
+
+      <p>Beyond code, I love exploring new technologies, blending creativity with technical precision.
+      My goal is to create AI-driven solutions that create real-world impact.</p>
+
+      <p>Proficient in <strong>Python</strong>, <strong>PyTorch</strong>, <strong>TensorFlow</strong>,
+      and <strong>OpenCV</strong>. Actively seeking opportunities to contribute to impactful AI solutions.</p>
+
+      <!-- Animated counters -->
+      <div class="astats">
+        <div class="ast" data-aos="zoom-in" data-aos-delay="150">
+          <div class="ast-num"><span class="an" data-t="7.8">0</span><span class="as">/10</span></div>
+          <p>CGPA</p>
+        </div>
+        <div class="ast" data-aos="zoom-in" data-aos-delay="200">
+          <div class="ast-num"><span class="an" data-t="3">0</span><span class="as">+</span></div>
+          <p>Projects</p>
+        </div>
+        <div class="ast" data-aos="zoom-in" data-aos-delay="250">
+          <div class="ast-num"><span class="an" data-t="50">0</span><span class="as">+</span></div>
+          <p>LeetCode</p>
+        </div>
+        <div class="ast" data-aos="zoom-in" data-aos-delay="300">
+          <div class="ast-num"><span class="an" data-t="1">0</span><span class="as">+</span></div>
+          <p>Internship</p>
+        </div>
+      </div>
+
+      <!-- Info pills -->
+      <div class="pills">
+        <div class="pill">
+          <i class="fas fa-map-marker-alt"></i>
+          <a href="https://www.google.com/maps/search/Bankura,+West+Bengal,+India" target="_blank" rel="noopener">Bankura, West Bengal, India</a>
+        </div>
+        <div class="pill"><i class="fas fa-graduation-cap"></i> BCA — IEM Kolkata (CGPA 7.8)</div>
+        <div class="pill"><i class="fas fa-calendar-alt"></i> DOB: August 08, 2005</div>
+        <div class="pill">
+          <i class="fas fa-envelope"></i>
+          <a href="mailto:gsiddhartha377@gmail.com">gsiddhartha377@gmail.com</a>
+        </div>
+        <div class="pill">
+          <i class="fas fa-phone"></i>
+          <a href="tel:+916296354575">+91 6296354575</a>
+        </div>
+      </div>
+
+      <!-- Hobbies -->
+      <div class="hobbies">
+        <span>🎵 Music</span>
+        <span>📷 Photography</span>
+        <span>🎮 Gaming</span>
+        <span>🏀 Sports</span>
+        <span>✈️ Travel</span>
+        <span>📚 Reading</span>
+      </div>
+
+      <a href="#" class="btn btn-p" id="cvBtn">
+        <i class="fas fa-download"></i> Download CV
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════════
+     HOBBIES & INTERESTS
+═══════════════════════════════════════════════════════════ -->
+<section id="hobbies" class="sec">
+  <div class="wrap">
+    <div class="sh" data-aos="fade-up">
+      <span class="stag">Beyond Code</span>
+      <h2>My <span class="g">Hobbies</span> & Interests</h2>
+      <div class="sl"></div>
+      <p class="sh-desc">Things I love to do when I'm not coding</p>
+    </div>
+
+    <div class="hobbies-grid">
+      <!-- Hobby 1 - Music (Clickable to Spotify) -->
+      <a href="https://open.spotify.com/user/31k2p2mvqowqtw47j6fbjo2g2jzu?si=6b9117d31070494e" 
+         target="_blank" 
+         rel="noopener" 
+         class="hobby-card hobby-card-link" 
+         data-aos="zoom-in" 
+         data-aos-delay="100">
+        <div class="hobby-icon">
+          <i class="fas fa-music"></i>
+        </div>
+        <h3>🎵 Music</h3>
+        <p>Exploring different genres and discovering new artists. Music fuels my creativity and keeps me motivated.</p>
+        <div class="hobby-link-indicator">
+          <i class="fab fa-spotify"></i> View on Spotify
+        </div>
+      </a>
+
+      <!-- Hobby 2 -->
+      <div class="hobby-card" data-aos="zoom-in" data-aos-delay="150">
+        <div class="hobby-icon">
+          <i class="fas fa-camera"></i>
+        </div>
+        <h3>📷 Photography</h3>
+        <p>Capturing moments and perspectives through the lens. Photography teaches me to see beauty in details.</p>
+      </div>
+
+      <!-- Hobby 3 -->
+      <div class="hobby-card" data-aos="zoom-in" data-aos-delay="200">
+        <div class="hobby-icon">
+          <i class="fas fa-gamepad"></i>
+        </div>
+        <h3>🎮 Gaming</h3>
+        <p>Strategic thinking and problem-solving through gaming. It's a great way to unwind and challenge myself.</p>
+      </div>
+
+      <!-- Hobby 4 -->
+      <div class="hobby-card" data-aos="zoom-in" data-aos-delay="100">
+        <div class="hobby-icon">
+          <i class="fas fa-basketball-ball"></i>
+        </div>
+        <h3>🏀 Sports</h3>
+        <p>Staying active and healthy through various sports. Teamwork and discipline are key lessons from sports.</p>
+      </div>
+
+      <!-- Hobby 5 -->
+      <div class="hobby-card" data-aos="zoom-in" data-aos-delay="150">
+        <div class="hobby-icon">
+          <i class="fas fa-plane"></i>
+        </div>
+        <h3>✈️ Travel</h3>
+        <p>Exploring new places and cultures. Travel broadens my perspective and inspires new ideas.</p>
+      </div>
+
+      <!-- Hobby 6 -->
+      <div class="hobby-card" data-aos="zoom-in" data-aos-delay="200">
+        <div class="hobby-icon">
+          <i class="fas fa-book"></i>
+        </div>
+        <h3>📚 Reading</h3>
+        <p>Diving into books on technology, self-improvement, and fiction. Reading expands my knowledge and imagination.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════════════════════
+     SKILLS
+═══════════════════════════════════════════════════════════ -->
+<section id="skills" class="sec alt">
+  <div class="wrap">
+    <div class="sh" data-aos="fade-up">
+      <span class="stag">What I Know</span>
+      <h2>My <span class="g">Skills</span></h2>
+      <div class="sl"></div>
+    </div>
+
+    <!-- Devicon scrolling ticker -->
+    <div class="ticker-wrap" data-aos="fade-up" data-aos-delay="100">
+      <div class="ticker" id="ticker">
+        <!-- First set -->
+        <div class="ti" data-n="Python"      data-d="Primary language for AI/ML, scripting, and automation."   data-l="90" style="--c:#3776AB"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python"/><span>Python</span></div>
+        <div class="ti" data-n="Java"        data-d="Backend development and object-oriented programming."      data-l="70" style="--c:#f89820"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java"/><span>Java</span></div>
+        <div class="ti" data-n="JavaScript"  data-d="Web interactivity, frontend logic, and Node.js backend."   data-l="75" style="--c:#F7DF1E"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript"/><span>JavaScript</span></div>
+        <div class="ti" data-n="React"       data-d="Component-based UI development with hooks and Vite."       data-l="75" style="--c:#61DAFB"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React"/><span>React</span></div>
+        <div class="ti" data-n="TensorFlow"  data-d="Deep learning framework for model training and deployment." data-l="85" style="--c:#FF6F00"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" alt="TensorFlow"/><span>TensorFlow</span></div>
+        <div class="ti" data-n="PyTorch"     data-d="Research-grade deep learning and neural network design."   data-l="80" style="--c:#EE4C2C"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" alt="PyTorch"/><span>PyTorch</span></div>
+        <div class="ti" data-n="Git"         data-d="Version control, branching, and collaborative workflows."  data-l="85" style="--c:#F05032"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git"/><span>Git</span></div>
+        <div class="ti" data-n="MongoDB"     data-d="NoSQL document database for scalable applications."        data-l="70" style="--c:#10b981"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" alt="MongoDB"/><span>MongoDB</span></div>
+        <div class="ti" data-n="MySQL"       data-d="Relational database design and SQL queries."               data-l="70" style="--c:#336791"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="MySQL"/><span>MySQL</span></div>
+        <div class="ti" data-n="OpenCV"      data-d="Computer vision library for image and video processing."   data-l="80" style="--c:#5C3EE8"><i class="fas fa-eye" style="font-size:2rem;color:#5C3EE8"></i><span>OpenCV</span></div>
+        <div class="ti" data-n="Tailwind"    data-d="Utility-first CSS framework for rapid UI development."     data-l="80" style="--c:#38BDF8"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" alt="Tailwind"/><span>Tailwind</span></div>
+        <div class="ti" data-n="Node.js"     data-d="Server-side JavaScript runtime for backend APIs."          data-l="70" style="--c:#68A063"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js"/><span>Node.js</span></div>
+        <!-- Duplicate set for seamless loop -->
+        <div class="ti" style="--c:#3776AB"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt=""/><span>Python</span></div>
+        <div class="ti" style="--c:#f89820"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt=""/><span>Java</span></div>
+        <div class="ti" style="--c:#F7DF1E"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt=""/><span>JavaScript</span></div>
+        <div class="ti" style="--c:#61DAFB"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt=""/><span>React</span></div>
+        <div class="ti" style="--c:#FF6F00"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" alt=""/><span>TensorFlow</span></div>
+        <div class="ti" style="--c:#EE4C2C"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" alt=""/><span>PyTorch</span></div>
+        <div class="ti" style="--c:#F05032"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt=""/><span>Git</span></div>
+        <div class="ti" style="--c:#10b981"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" alt=""/><span>MongoDB</span></div>
+        <div class="ti" style="--c:#336791"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt=""/><span>MySQL</span></div>
+        <div class="ti" style="--c:#5C3EE8"><i class="fas fa-eye" style="font-size:2rem;color:#5C3EE8"></i><span>OpenCV</span></div>
+        <div class="ti" style="--c:#38BDF8"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" alt=""/><span>Tailwind</span></div>
+        <div class="ti" style="--c:#68A063"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt=""/><span>Node.js</span></div>
+      </div>
+    </div>
+
+    <!-- 6 skill category cards -->
+    <div class="scats">
+      <div class="scat" data-aos="fade-up" data-aos-delay="100">
+        <h4><i class="fas fa-code"></i> Programming Languages</h4>
+        <div class="sb"><span>Python</span><span>90%</span><div class="sbg"><div class="sbf" style="--w:90%;--c:#3776AB"></div></div></div>
+        <div class="sb"><span>JavaScript</span><span>75%</span><div class="sbg"><div class="sbf" style="--w:75%;--c:#F7DF1E"></div></div></div>
+        <div class="sb"><span>Java</span><span>70%</span><div class="sbg"><div class="sbf" style="--w:70%;--c:#f89820"></div></div></div>
+        <div class="sb"><span>SQL</span><span>70%</span><div class="sbg"><div class="sbf" style="--w:70%;--c:#336791"></div></div></div>
+      </div>
+      <div class="scat" data-aos="fade-up" data-aos-delay="150">
+        <h4><i class="fas fa-brain"></i> AI / ML Stack</h4>
+        <div class="sb"><span>PyTorch / TensorFlow</span><span>85%</span><div class="sbg"><div class="sbf" style="--w:85%;--c:#EE4C2C"></div></div></div>
+        <div class="sb"><span>OpenCV</span><span>80%</span><div class="sbg"><div class="sbf" style="--w:80%;--c:#5C3EE8"></div></div></div>
+        <div class="sb"><span>Hugging Face</span><span>75%</span><div class="sbg"><div class="sbf" style="--w:75%;--c:#FFD21E"></div></div></div>
+        <div class="sb"><span>Whisper ASR</span><span>70%</span><div class="sbg"><div class="sbf" style="--w:70%;--c:#a78bfa"></div></div></div>
+      </div>
+      <div class="scat" data-aos="fade-up" data-aos-delay="200">
+        <h4><i class="fas fa-tools"></i> Frameworks &amp; Tools</h4>
+        <div class="sb"><span>React / Vite</span><span>75%</span><div class="sbg"><div class="sbf" style="--w:75%;--c:#61DAFB"></div></div></div>
+        <div class="sb"><span>Tailwind CSS</span><span>80%</span><div class="sbg"><div class="sbf" style="--w:80%;--c:#38BDF8"></div></div></div>
+        <div class="sb"><span>Git &amp; GitHub</span><span>85%</span><div class="sbg"><div class="sbf" style="--w:85%;--c:#F05032"></div></div></div>
+        <div class="sb"><span>Supabase</span><span>70%</span><div class="sbg"><div class="sbf" style="--w:70%;--c:#3ECF8E"></div></div></div>
+      </div>
+      <div class="scat" data-aos="fade-up" data-aos-delay="100">
+        <h4><i class="fas fa-microchip"></i> Core Concepts</h4>
+        <div class="sb"><span>Deep Learning</span><span>85%</span><div class="sbg"><div class="sbf" style="--w:85%;--c:#7c3aed"></div></div></div>
+        <div class="sb"><span>Computer Vision</span><span>80%</span><div class="sbg"><div class="sbf" style="--w:80%;--c:#6d28d9"></div></div></div>
+        <div class="sb"><span>NLP</span><span>75%</span><div class="sbg"><div class="sbf" style="--w:75%;--c:#a78bfa"></div></div></div>
+        <div class="sb"><span>Data Structures</span><span>75%</span><div class="sbg"><div class="sbf" style="--w:75%;--c:#10b981"></div></div></div>
+      </div>
+      <div class="scat" data-aos="fade-up" data-aos-delay="150">
+        <h4><i class="fas fa-shield-alt"></i> Cyber Security</h4>
+        <div class="sb"><span>Network Security</span><span>70%</span><div class="sbg"><div class="sbf" style="--w:70%;--c:#ef4444"></div></div></div>
+        <div class="sb"><span>Ethical Hacking</span><span>65%</span><div class="sbg"><div class="sbf" style="--w:65%;--c:#f97316"></div></div></div>
+        <div class="sb"><span>Phishing Analysis</span><span>70%</span><div class="sbg"><div class="sbf" style="--w:70%;--c:#eab308"></div></div></div>
+        <div class="sb"><span>OSINT</span><span>65%</span><div class="sbg"><div class="sbf" style="--w:65%;--c:#38BDF8"></div></div></div>
+      </div>
+      <div class="scat" data-aos="fade-up" data-aos-delay="200">
+        <h4><i class="fas fa-users"></i> Soft Skills</h4>
+        <div class="sb"><span>Problem Solving</span><span>90%</span><div class="sbg"><div class="sbf" style="--w:90%;--c:#10b981"></div></div></div>
+        <div class="sb"><span>Communication</span><span>85%</span><div class="sbg"><div class="sbf" style="--w:85%;--c:#61DAFB"></div></div></div>
+        <div class="sb"><span>Adaptability</span><span>88%</span><div class="sbg"><div class="sbf" style="--w:88%;--c:#a78bfa"></div></div></div>
+        <div class="sb"><span>Team Work</span><span>85%</span><div class="sbg"><div class="sbf" style="--w:85%;--c:#f97316"></div></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════════
+     PROJECTS
+═══════════════════════════════════════════════════════════ -->
+<section id="projects" class="sec">
+  <div class="wrap">
+    <div class="sh" data-aos="fade-up">
+      <span class="stag">What I've Built</span>
+      <h2>My <span class="g">Projects</span></h2>
+      <div class="sl"></div>
+    </div>
+
+    <div class="pgrid">
+      <!-- Project 1 -->
+      <div class="pc" data-aos="fade-up" data-aos-delay="100">
+        <div class="pimg">
+          <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=800&q=80" alt="Heart Disease Prediction" loading="lazy"/>
+          <div class="pimg-overlay">
+            <i class="fas fa-heartbeat"></i>
+          </div>
+        </div>
+        <div class="pb">
+          <h3>🫀 Heart Disease Prediction</h3>
+          <p>Deep learning model using MobileNetV2 + TensorFlow/Keras to predict heart disease from
+          medical imaging. Integrated OpenCV for preprocessing, trained on Google Colab with GPU acceleration.</p>
+          <div class="ptags">
+            <span>Python</span><span>TensorFlow</span><span>MobileNetV2</span><span>OpenCV</span><span>Google Colab</span>
+          </div>
+          <div class="plinks">
+            <a href="https://github.com/Siddhartha544" target="_blank" rel="noopener" class="pbtn">
+              <i class="fab fa-github"></i> Code
+            </a>
+            <a href="https://colab.research.google.com/drive/1jR7xxJ0-lm8qHpx0-JoUJeF3Q7AYIaDW?usp=sharing" 
+               target="_blank" 
+               rel="noopener" 
+               class="pbtn colab">
+              <i class="fas fa-laptop-code"></i> Colab
+            </a>
+            <a href="#" class="pbtn live">Live <i class="fas fa-external-link-alt"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 2 -->
+      <div class="pc" data-aos="fade-up" data-aos-delay="200">
+        <div class="pimg">
+          <img src="https://images.unsplash.com/photo-1592210454359-9043f067919b?w=800&q=80" alt="Weather Prediction" loading="lazy"/>
+          <div class="pimg-overlay">
+            <i class="fas fa-cloud-sun-rain"></i>
+          </div>
+        </div>
+        <div class="pb">
+          <h3>🌦️ Weather Prediction for E-Agriculture</h3>
+          <p>Weather dashboard for 20+ Indian states. Live data via Open-Meteo API, 7-day forecasts
+          with interactive charts, and real-time extreme weather alerts for sustainable farming.</p>
+          <div class="ptags">
+            <span>React</span><span>Vite</span><span>Tailwind CSS</span><span>Open-Meteo API</span>
+          </div>
+          <div class="plinks">
+            <a href="https://github.com/arnabdutta04/Weather-Prediction-for-Sustainable-E-Agriculture"
+               target="_blank" rel="noopener" class="pbtn">
+              <i class="fab fa-github"></i> Code
+            </a>
+            <a href="#" class="pbtn live">Live <i class="fas fa-external-link-alt"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 3 -->
+      <div class="pc" data-aos="fade-up" data-aos-delay="300">
+        <div class="pimg">
+          <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=800&q=80" alt="HouseAll Real Estate" loading="lazy"/>
+          <div class="pimg-overlay">
+            <i class="fas fa-home"></i>
+          </div>
+        </div>
+        <div class="pb">
+          <h3>🏠 HouseAll</h3>
+          <p>Full-stack real estate platform with property listings, user authentication, and real-time
+          chat. Built with React Native, Node.js, MongoDB, and Socket.io for live communication.</p>
+          <div class="ptags">
+            <span>React Native</span><span>Node.js</span><span>MongoDB</span><span>Socket.io</span>
+          </div>
+          <div class="plinks">
+            <a href="https://github.com/Siddhartha544" target="_blank" rel="noopener" class="pbtn">
+              <i class="fab fa-github"></i> Code
+            </a>
+            <a href="#" class="pbtn live">Live <i class="fas fa-external-link-alt"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════════
+     RESUME — 2-column dot timeline
+═══════════════════════════════════════════════════════════ -->
+<section id="resume" class="sec alt">
+  <div class="wrap">
+    <div class="sh" data-aos="fade-up">
+      <span class="stag">My Journey</span>
+      <h2>Education &amp; <span class="g">Experience</span></h2>
+      <div class="sl"></div>
+    </div>
+
+    <div class="tgrid">
+      <!-- Education column -->
+      <div data-aos="fade-right" data-aos-delay="100">
+        <h3 class="tcol-title"><i class="fas fa-graduation-cap"></i> Education</h3>
+
+        <div class="tl-item">
+          <div class="tdot"></div>
+          <div class="tc">
+            <span class="ty">2023 – 2026</span>
+            <h4>Bachelor of Computer Application (BCA)</h4>
+            <p>Institute of Engineering and Management, Kolkata</p>
+            <span class="tbadge">CGPA: 7.8 / 10</span>
+          </div>
+        </div>
+
+        <div class="tl-item">
+          <div class="tdot"></div>
+          <div class="tc">
+            <span class="ty">2023</span>
+            <h4>Higher Secondary (XII) — Science</h4>
+            <p>Banki Sendra High School (WBCHSE)</p>
+            <span class="tbadge">70.60%</span>
+          </div>
+        </div>
+
+        <div class="tl-item">
+          <div class="tdot"></div>
+          <div class="tc">
+            <span class="ty">2021</span>
+            <h4>Secondary (X)</h4>
+            <p>Banki Sendra High School (WBBSE)</p>
+            <span class="tbadge">77.60%</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Experience column -->
+      <div data-aos="fade-left" data-aos-delay="200">
+        <h3 class="tcol-title"><i class="fas fa-briefcase"></i> Experience</h3>
+
+        <div class="tl-item">
+          <div class="tdot"></div>
+          <div class="tc">
+            <span class="ty">May – Jul 2025</span>
+            <h4>Cyber Security Intern</h4>
+            <p>Euphoria Genx</p>
+            <span class="tbadge">Internship</span>
+            <a href="https://drive.google.com/file/d/1MRW441AAq9FeCGmaIrHRk4rNe8hXnGQP/view?usp=drivesdk"
+               target="_blank" rel="noopener" class="cert-link">
+              <i class="fas fa-certificate"></i> View Certificate
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="resume-cta" data-aos="fade-up">
+      <a href="#" class="btn btn-p" id="cvBtn2">
+        <i class="fas fa-download"></i> Download Resume
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════════
+     CERTIFICATIONS
+═══════════════════════════════════════════════════════════ -->
+<section id="certs" class="sec">
+  <div class="wrap">
+    <div class="sh" data-aos="fade-up">
+      <span class="stag">Achievements</span>
+      <h2>My <span class="g">Certificates</span></h2>
+      <div class="sl"></div>
+    </div>
+
+    <div class="cgrid">
+      <!-- Certificate 1 - Cyber Security -->
+      <div class="cc-flip-container" data-aos="zoom-in" data-aos-delay="100">
+        <div class="cc-flipper">
+          <!-- Front of card -->
+          <div class="cc-front">
+            <div class="cert-icon">
+              <i class="fas fa-shield-alt"></i>
+            </div>
+            <h3>Cyber Security Internship</h3>
+            <p><i class="fas fa-building"></i> Euphoria Genx</p>
+            <p><i class="fas fa-calendar-alt"></i> May – July 2025</p>
+            <div class="cert-hover-hint">
+              <i class="fas fa-eye"></i>
+              <span>Hover to view certificate</span>
+            </div>
+          </div>
+          <!-- Back of card -->
+          <div class="cc-back">
+            <div class="cert-full-image">
+              <img src="https://drive.google.com/thumbnail?id=1MRW441AAq9FeCGmaIrHRk4rNe8hXnGQP&sz=w1200" 
+                   alt="Cyber Security Certificate Full View" 
+                   loading="lazy"/>
+            </div>
+            <div class="cert-back-footer">
+              <a href="https://drive.google.com/file/d/1MRW441AAq9FeCGmaIrHRk4rNe8hXnGQP/view?usp=drivesdk"
+                 target="_blank" rel="noopener" class="cvbtn" onclick="event.stopPropagation()">
+                <i class="fas fa-external-link-alt"></i> Open Full Size
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Certificate 2 - DevTown -->
+      <div class="cc-flip-container" data-aos="zoom-in" data-aos-delay="200">
+        <div class="cc-flipper">
+          <!-- Front of card -->
+          <div class="cc-front">
+            <div class="cert-icon">
+              <i class="fas fa-code"></i>
+            </div>
+            <h3>Web Developer Certification</h3>
+            <p><i class="fas fa-building"></i> DevTown</p>
+            <p><i class="fas fa-calendar-alt"></i> 2024</p>
+            <div class="cert-hover-hint">
+              <i class="fas fa-eye"></i>
+              <span>Hover to view certificate</span>
+            </div>
+          </div>
+          <!-- Back of card -->
+          <div class="cc-back">
+            <div class="cert-full-image">
+              <img src="https://drive.google.com/thumbnail?id=1VbJ3XArRuywBew2GoLvkWOH1bftDBSHZ&sz=w1200" 
+                   alt="DevTown Certificate Full View" 
+                   loading="lazy"/>
+            </div>
+            <div class="cert-back-footer">
+              <a href="https://drive.google.com/file/d/1VbJ3XArRuywBew2GoLvkWOH1bftDBSHZ/view?usp=drivesdk"
+                 target="_blank" rel="noopener" class="cvbtn" onclick="event.stopPropagation()">
+                <i class="fas fa-external-link-alt"></i> Open Full Size
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════════
+     ACHIEVEMENTS & BADGES
+═══════════════════════════════════════════════════════════ -->
+<section id="achievements" class="sec alt">
+  <div class="wrap">
+    <div class="sh" data-aos="fade-up">
+      <span class="stag">Milestones</span>
+      <h2>Achievements &amp; <span class="g">Badges</span></h2>
+      <div class="sl"></div>
+    </div>
+
+    <div class="achievements-grid">
+      <!-- Google Arcade -->
+      <div class="achievement-card" data-aos="flip-left" data-aos-delay="100" onclick="openGoogleModal()">
+        <div class="ach-badge google">
+          <div class="ach-icon">
+            <i class="fab fa-google"></i>
+          </div>
+          <div class="ach-glow"></div>
+        </div>
+        <h3>Google Cloud Arcade</h3>
+        <p class="ach-desc">Completed Google Cloud Arcade challenges and earned skill badges in cloud computing</p>
+        <div class="ach-stats">
+          <div class="ach-stat">
+            <span class="ach-num">15+</span>
+            <span class="ach-label">Badges</span>
+          </div>
+          <div class="ach-stat">
+            <span class="ach-num">2024</span>
+            <span class="ach-label">Year</span>
+          </div>
+        </div>
+        <button class="ach-btn" onclick="event.stopPropagation(); openGoogleModal();">
+          View Goodies <i class="fas fa-gift"></i>
+        </button>
+      </div>
+
+      <!-- Hacktoberfest -->
+      <div class="achievement-card" data-aos="flip-left" data-aos-delay="200" onclick="openHacktoberModal()">
+        <div class="ach-badge hacktoberfest">
+          <div class="ach-icon">
+            <i class="fas fa-code-branch"></i>
+          </div>
+          <div class="ach-glow"></div>
+        </div>
+        <h3>Hacktoberfest</h3>
+        <p class="ach-desc">Successfully completed Hacktoberfest by contributing to open-source projects</p>
+        <div class="ach-stats">
+          <div class="ach-stat">
+            <span class="ach-num">4+</span>
+            <span class="ach-label">PRs</span>
+          </div>
+          <div class="ach-stat">
+            <span class="ach-num">2024</span>
+            <span class="ach-label">Year</span>
+          </div>
+        </div>
+        <button class="ach-btn" onclick="event.stopPropagation(); openHacktoberModal();">
+          View Goodies <i class="fas fa-gift"></i>
+        </button>
+      </div>
+
+      <!-- GitHub -->
+      <div class="achievement-card" data-aos="flip-left" data-aos-delay="300">
+        <div class="ach-badge github">
+          <div class="ach-icon">
+            <i class="fab fa-github"></i>
+          </div>
+          <div class="ach-glow"></div>
+        </div>
+        <h3>GitHub Achievements</h3>
+        <p class="ach-desc">Active contributor with multiple repositories and consistent commit history</p>
+        <div class="ach-stats">
+          <div class="ach-stat">
+            <span class="ach-num">50+</span>
+            <span class="ach-label">Commits</span>
+          </div>
+          <div class="ach-stat">
+            <span class="ach-num">3+</span>
+            <span class="ach-label">Repos</span>
+          </div>
+        </div>
+        <a href="https://github.com/Siddhartha544" target="_blank" rel="noopener" class="ach-btn">
+          View Profile <i class="fas fa-arrow-right"></i>
+        </a>
+      </div>
+    </div>
+
+    <!-- Achievement Highlights -->
+    <div class="ach-highlights" data-aos="fade-up" data-aos-delay="400">
+      <div class="ach-highlight">
+        <i class="fas fa-trophy"></i>
+        <div>
+          <h4>Open Source Contributor</h4>
+          <p>Active participant in open-source community</p>
+        </div>
+      </div>
+      <div class="ach-highlight">
+        <i class="fas fa-star"></i>
+        <div>
+          <h4>Cloud Enthusiast</h4>
+          <p>Google Cloud certified skill badges</p>
+        </div>
+      </div>
+      <div class="ach-highlight">
+        <i class="fas fa-code"></i>
+        <div>
+          <h4>Problem Solver</h4>
+          <p>50+ LeetCode problems solved</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════════
+     CREATIVE COMPANIONS
+═══════════════════════════════════════════════════════════ -->
+<section id="companions" class="sec">
+  <div class="wrap">
+    <div class="sh" data-aos="fade-up">
+      <span class="stag">My Team</span>
+      <h2>Creative <span class="g">Companions</span></h2>
+      <div class="sl"></div>
+      <p class="sh-desc">Amazing people I've collaborated with on various projects</p>
+    </div>
+
+    <div class="companions-grid">
+      <!-- Companion 1 - Add your team member -->
+      <div class="companion-card" data-aos="zoom-in" data-aos-delay="100">
+        <div class="companion-avatar">
+          <img src="https://ui-avatars.com/api/?name=Team+Member&size=200&background=7c3aed&color=fff&bold=true" 
+               alt="Team Member" 
+               loading="lazy"/>
+          <div class="companion-status"></div>
+        </div>
+        <h3>Team Member Name</h3>
+        <p class="companion-role">Full Stack Developer</p>
+        <p class="companion-bio">Passionate developer specializing in web technologies and UI/UX design</p>
+        <div class="companion-skills">
+          <span>React</span>
+          <span>Node.js</span>
+          <span>MongoDB</span>
+        </div>
+        <div class="companion-social">
+          <a href="https://github.com/Siddhartha544" target="_blank" rel="noopener" title="GitHub">
+            <i class="fab fa-github"></i>
+          </a>
+          <a href="https://linkedin.com/" target="_blank" rel="noopener" title="LinkedIn">
+            <i class="fab fa-linkedin"></i>
+          </a>
+          <a href="https://twitter.com/" target="_blank" rel="noopener" title="Twitter">
+            <i class="fab fa-twitter"></i>
+          </a>
+          <a href="mailto:email@example.com" title="Email">
+            <i class="fas fa-envelope"></i>
+          </a>
+        </div>
+        <a href="#" class="companion-btn">View Profile</a>
+      </div>
+
+      <!-- Companion 2 - Add another team member -->
+      <div class="companion-card" data-aos="zoom-in" data-aos-delay="200">
+        <div class="companion-avatar">
+          <img src="https://ui-avatars.com/api/?name=Collaborator&size=200&background=a78bfa&color=fff&bold=true" 
+               alt="Collaborator" 
+               loading="lazy"/>
+          <div class="companion-status"></div>
+        </div>
+        <h3>Collaborator Name</h3>
+        <p class="companion-role">AI/ML Engineer</p>
+        <p class="companion-bio">Machine learning enthusiast working on cutting-edge AI solutions</p>
+        <div class="companion-skills">
+          <span>Python</span>
+          <span>TensorFlow</span>
+          <span>PyTorch</span>
+        </div>
+        <div class="companion-social">
+          <a href="https://github.com/Siddhartha544" target="_blank" rel="noopener" title="GitHub">
+            <i class="fab fa-github"></i>
+          </a>
+          <a href="https://linkedin.com/" target="_blank" rel="noopener" title="LinkedIn">
+            <i class="fab fa-linkedin"></i>
+          </a>
+          <a href="https://twitter.com/" target="_blank" rel="noopener" title="Twitter">
+            <i class="fab fa-twitter"></i>
+          </a>
+          <a href="mailto:email@example.com" title="Email">
+            <i class="fas fa-envelope"></i>
+          </a>
+        </div>
+        <a href="#" class="companion-btn">View Profile</a>
+      </div>
+
+      <!-- Companion 3 - Add another team member -->
+      <div class="companion-card" data-aos="zoom-in" data-aos-delay="300">
+        <div class="companion-avatar">
+          <img src="https://ui-avatars.com/api/?name=Designer&size=200&background=6d28d9&color=fff&bold=true" 
+               alt="Designer" 
+               loading="lazy"/>
+          <div class="companion-status"></div>
+        </div>
+        <h3>Designer Name</h3>
+        <p class="companion-role">UI/UX Designer</p>
+        <p class="companion-bio">Creative designer crafting beautiful and intuitive user experiences</p>
+        <div class="companion-skills">
+          <span>Figma</span>
+          <span>Adobe XD</span>
+          <span>Illustrator</span>
+        </div>
+        <div class="companion-social">
+          <a href="https://github.com/Siddhartha544" target="_blank" rel="noopener" title="GitHub">
+            <i class="fab fa-github"></i>
+          </a>
+          <a href="https://linkedin.com/" target="_blank" rel="noopener" title="LinkedIn">
+            <i class="fab fa-linkedin"></i>
+          </a>
+          <a href="https://dribbble.com/" target="_blank" rel="noopener" title="Dribbble">
+            <i class="fab fa-dribbble"></i>
+          </a>
+          <a href="mailto:email@example.com" title="Email">
+            <i class="fas fa-envelope"></i>
+          </a>
+        </div>
+        <a href="#" class="companion-btn">View Profile</a>
+      </div>
+    </div>
+
+    <!-- Collaboration CTA -->
+    <div class="collab-cta" data-aos="fade-up" data-aos-delay="400">
+      <h3>Want to Collaborate?</h3>
+      <p>I'm always open to working with talented individuals on exciting projects!</p>
+      <a href="#contact" class="btn btn-p">
+        <i class="fas fa-handshake"></i> Let's Connect
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════════
+     CONTACT
+═══════════════════════════════════════════════════════════ -->
+<section id="contact" class="sec alt">
+  <div class="wrap">
+    <div class="sh" data-aos="fade-up">
+      <span class="stag">Let's Talk</span>
+      <h2>Get In <span class="g">Touch</span></h2>
+      <div class="sl"></div>
+    </div>
+
+    <div class="ctgrid">
+      <!-- Left: contact info -->
+      <div data-aos="fade-right" data-aos-delay="100">
+        <h3>Let's Connect &amp; Collaborate 🤝</h3>
+        <p class="ct-sub">Whether it's a new project, collaboration, or just a hello — my inbox is always open.</p>
+
+        <div class="cilist">
+          <a href="mailto:gsiddhartha377@gmail.com" class="cii">
+            <div class="cico"><i class="fas fa-envelope"></i></div>
+            <div><p>Email</p><span>gsiddhartha377@gmail.com</span></div>
+          </a>
+          <a href="tel:+916296354575" class="cii">
+            <div class="cico"><i class="fas fa-phone"></i></div>
+            <div><p>Phone</p><span>+91 6296354575</span></div>
+          </a>
+          <a href="https://www.google.com/maps/search/Bankura,+West+Bengal,+India"
+             target="_blank" rel="noopener" class="cii">
+            <div class="cico"><i class="fas fa-map-marker-alt"></i></div>
+            <div><p>Location</p><span>Bankura, West Bengal, India</span></div>
+          </a>
+        </div>
+
+        <div class="csoc">
+          <a href="https://github.com/Siddhartha544"   target="_blank" rel="noopener" title="GitHub"><i class="fab fa-github"></i></a>
+          <a href="https://linkedin.com/" target="_blank" rel="noopener" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+          <a href="https://wa.me/916296354575?text=Hi" target="_blank" rel="noopener" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+          <a href="mailto:gsiddhartha377@gmail.com" title="Email"><i class="fas fa-envelope"></i></a>
+          <a href="https://leetcode.com/u/siddhartha_2005/" target="_blank" rel="noopener" title="LeetCode"><i class="fas fa-code"></i></a>
+        </div>
+      </div>
+
+      <!-- Right: contact form -->
+      <form id="contactForm" data-aos="fade-left" data-aos-delay="200" novalidate>
+        <div class="frow">
+          <div class="fg">
+            <label for="cName">Name</label>
+            <input type="text" id="cName" placeholder="Your Name" required autocomplete="name"/>
+          </div>
+          <div class="fg">
+            <label for="cEmail">Email</label>
+            <input type="email" id="cEmail" placeholder="Your Email" required autocomplete="email"/>
+          </div>
+        </div>
+        <div class="fg">
+          <label for="cSubject">Subject</label>
+          <input type="text" id="cSubject" placeholder="Subject" required/>
+        </div>
+        <div class="fg">
+          <label for="cMsg">Message</label>
+          <textarea id="cMsg" rows="5" placeholder="Your Message" required></textarea>
+        </div>
+        <div class="fbtns">
+          <button type="submit" class="btn btn-p">
+            Send Message <i class="fas fa-paper-plane"></i>
+          </button>
+          <a href="https://wa.me/916296354575?text=Hi"
+             target="_blank" rel="noopener" class="btn btn-wa">
+            <i class="fab fa-whatsapp"></i> WhatsApp
+          </a>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="wrap footer-inner">
+    <p>@SIDDHARTHA GHOSH</p>
+    <div class="fsoc">
+      <a href="https://github.com/Siddhartha544"   target="_blank" rel="noopener" title="GitHub"><i class="fab fa-github"></i></a>
+      <a href="https://linkedin.com/" target="_blank" rel="noopener" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+      <a href="https://leetcode.com/u/siddhartha_2005/" target="_blank" rel="noopener" title="LeetCode"><i class="fas fa-code"></i></a>
+      <a href="mailto:gsiddhartha377@gmail.com" title="Email"><i class="fas fa-envelope"></i></a>
+    </div>
+  </div>
+</footer>
+
+<!-- Back to Top Button -->
+<button id="backToTop" class="back-to-top" aria-label="Back to top">
+  <i class="fas fa-arrow-up"></i>
+</button>
+
+<!-- Mouse tail canvas -->
+<canvas id="tail"></canvas>
+
+<!-- ═══════════════════════════════════════════════════════════
+     SKILL MODAL
+═══════════════════════════════════════════════════════════ -->
+<div id="sModal" role="dialog" aria-modal="true" aria-labelledby="sName">
+  <div id="sBg"></div>
+  <div id="sCard">
+    <button id="sClose" aria-label="Close"><i class="fas fa-times"></i></button>
+    <div id="sIco"></div>
+    <h2 id="sName"></h2>
+    <p id="sDesc"></p>
+    <div id="sLvl"></div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════════════════════
+     CV MODAL
+═══════════════════════════════════════════════════════════ -->
+<div id="cvModal" role="dialog" aria-modal="true" aria-label="CV Preview">
+  <div id="cvBg"></div>
+  <div id="cvBox">
+    <div id="cvHead">
+      <span><i class="fas fa-file-pdf"></i>&nbsp; Siddhartha Ghosh — CV</span>
+      <div style="display:flex;gap:.8rem;align-items:center">
+        <a href="https://drive.google.com/uc?export=download&id=1rcfexPzJSkEGZLp34mYZeQ06hT6ERJa3"
+           class="btn btn-p" style="padding:.4rem 1.1rem;font-size:.78rem" download>
+          <i class="fas fa-download"></i> Download
+        </a>
+        <button id="cvClose" aria-label="Close CV"><i class="fas fa-times"></i></button>
+      </div>
+    </div>
+    <iframe
+      src="https://drive.google.com/file/d/1rcfexPzJSkEGZLp34mYZeQ06hT6ERJa3/preview"
+      id="cvFrame"
+      allow="autoplay"
+      title="Siddhartha Ghosh CV"
+    ></iframe>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════════════════════
+     GOOGLE ARCADE GOODIES MODAL
+═══════════════════════════════════════════════════════════ -->
+<div id="googleModal" role="dialog" aria-modal="true" aria-labelledby="googleModalTitle">
+  <div id="googleBg" onclick="closeGoogleModal()"></div>
+  <div id="googleBox">
+    <div id="googleHead">
+      <div>
+        <i class="fab fa-google" style="color:#4285F4;margin-right:.5rem"></i>
+        <span id="googleModalTitle">Google Cloud Arcade Goodies</span>
+      </div>
+      <button id="googleClose" aria-label="Close" onclick="closeGoogleModal()">
+        <i class="fas fa-times"></i>
+      </button>
+    </div>
+    <div id="googleContent">
+      <div class="google-intro">
+        <h3>🎉 My Google Cloud Arcade Achievements</h3>
+        <p>Check out the awesome goodies and swag I earned from completing Google Cloud Arcade challenges!</p>
+      </div>
+      
+      <div class="google-gallery">
+        <div class="google-item" data-aos="zoom-in" data-aos-delay="100">
+          <div class="google-img-wrap">
+            <img src="https://drive.google.com/thumbnail?id=1k_Tia9r74GkPsKCvCbUAmv3KLlm3g6rR&sz=w800" 
+                 alt="Google Arcade Goodies 1" 
+                 loading="lazy"
+                 onclick="openImageFullscreen(this.src)"/>
+            <div class="google-overlay">
+              <i class="fas fa-search-plus"></i>
+            </div>
+          </div>
+          <p class="google-caption">Google Cloud Swag & Badges</p>
+        </div>
+        
+        <div class="google-item" data-aos="zoom-in" data-aos-delay="200">
+          <div class="google-img-wrap">
+            <img src="https://drive.google.com/thumbnail?id=164xWOcHnnFgUdRytVl_z6Wm-aoQWKEMn&sz=w800" 
+                 alt="Google Arcade Goodies 2" 
+                 loading="lazy"
+                 onclick="openImageFullscreen(this.src)"/>
+            <div class="google-overlay">
+              <i class="fas fa-search-plus"></i>
+            </div>
+          </div>
+          <p class="google-caption">Achievement Certificates</p>
+        </div>
+      </div>
+      
+      <div class="google-stats-box">
+        <div class="google-stat-item">
+          <i class="fas fa-trophy"></i>
+          <div>
+            <span class="google-stat-num">15+</span>
+            <span class="google-stat-label">Skill Badges</span>
+          </div>
+        </div>
+        <div class="google-stat-item">
+          <i class="fas fa-gift"></i>
+          <div>
+            <span class="google-stat-num">2</span>
+            <span class="google-stat-label">Goodies Received</span>
+          </div>
+        </div>
+        <div class="google-stat-item">
+          <i class="fas fa-cloud"></i>
+          <div>
+            <span class="google-stat-num">2024</span>
+            <span class="google-stat-label">Year Completed</span>
+          </div>
+        </div>
+      </div>
+      
+      <a href="https://www.cloudskillsboost.google/" target="_blank" rel="noopener" class="google-profile-btn">
+        <i class="fab fa-google"></i> View My Google Cloud Profile
+      </a>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════════════════════
+     HACKTOBERFEST GOODIES MODAL
+═══════════════════════════════════════════════════════════ -->
+<div id="hacktoberModal" role="dialog" aria-modal="true" aria-labelledby="hacktoberModalTitle">
+  <div id="hacktoberBg" onclick="closeHacktoberModal()"></div>
+  <div id="hacktoberBox">
+    <div id="hacktoberHead">
+      <div>
+        <i class="fas fa-code-branch" style="color:#FF8AE2;margin-right:.5rem"></i>
+        <span id="hacktoberModalTitle">Hacktoberfest Achievements</span>
+      </div>
+      <button id="hacktoberClose" aria-label="Close" onclick="closeHacktoberModal()">
+        <i class="fas fa-times"></i>
+      </button>
+    </div>
+    <div id="hacktoberContent">
+      <div class="hacktober-intro">
+        <h3>🎃 My Hacktoberfest Journey</h3>
+        <p>Celebrating open-source contributions and the amazing swag I received from Hacktoberfest 2024!</p>
+      </div>
+      
+      <div class="hacktober-gallery">
+        <div class="hacktober-item" data-aos="zoom-in" data-aos-delay="100">
+          <div class="hacktober-img-wrap">
+            <img src="https://drive.google.com/thumbnail?id=1qyzxKwj-SLsQSHbNShnnnnWSbGzPXjPo&sz=w800" 
+                 alt="Hacktoberfest Goodies" 
+                 loading="lazy"
+                 onclick="openImageFullscreen(this.src)"/>
+            <div class="hacktober-overlay">
+              <i class="fas fa-search-plus"></i>
+            </div>
+          </div>
+          <p class="hacktober-caption">Hacktoberfest Swag & Certificate</p>
+        </div>
+      </div>
+      
+      <div class="hacktober-stats-box">
+        <div class="hacktober-stat-item">
+          <i class="fas fa-code-branch"></i>
+          <div>
+            <span class="hacktober-stat-num">4+</span>
+            <span class="hacktober-stat-label">Pull Requests</span>
+          </div>
+        </div>
+        <div class="hacktober-stat-item">
+          <i class="fas fa-gift"></i>
+          <div>
+            <span class="hacktober-stat-num">1</span>
+            <span class="hacktober-stat-label">Swag Kit</span>
+          </div>
+        </div>
+        <div class="hacktober-stat-item">
+          <i class="fas fa-users"></i>
+          <div>
+            <span class="hacktober-stat-num">2024</span>
+            <span class="hacktober-stat-label">Year Completed</span>
+          </div>
+        </div>
+      </div>
+      
+      <a href="https://hacktoberfest.com/" target="_blank" rel="noopener" class="hacktober-profile-btn">
+        <i class="fas fa-code-branch"></i> View Hacktoberfest Event
+      </a>
+    </div>
+  </div>
+</div>
+
+<!-- Image Fullscreen Modal -->
+<div id="imageFullscreen" onclick="closeImageFullscreen()">
+  <button class="fullscreen-close" onclick="closeImageFullscreen()">
+    <i class="fas fa-times"></i>
+  </button>
+  <img id="fullscreenImg" src="" alt="Fullscreen view"/>
+</div>
+
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
